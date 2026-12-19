@@ -1,0 +1,5 @@
+unemployment_band,store_weeks,stores,avg_store_weekly_sales
+a) < 6 %,586,11,1174918.0
+b) 6-8 %,2594,32,1058559.0
+c) 8-10 %,2224,31,1039278.0
+d) >= 10 %,581,7,836765.0

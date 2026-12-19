@@ -1,0 +1,7 @@
+product_line,invoices,units,revenue,share_pct,avg_unit_price,avg_rating,vs_avg,revenue_rank
+Food and beverages,174,952,56145.0,17.4,56.01,7.11,Above average,1
+Sports and travel,166,920,55123.0,17.1,56.99,6.92,Above average,2
+Electronic accessories,170,971,54338.0,16.8,53.55,6.92,Above average,3
+Fashion accessories,178,902,54306.0,16.8,57.15,7.03,Above average,4
+Home and lifestyle,160,911,53862.0,16.7,55.32,6.84,Above average,5
+Health and beauty,152,854,49194.0,15.2,54.85,7.0,Below average,6

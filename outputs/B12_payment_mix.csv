@@ -1,0 +1,10 @@
+branch,payment,invoices,pct_of_branch_invoices
+A,Ewallet,126,37.1
+A,Cash,110,32.4
+A,Credit card,104,30.6
+B,Ewallet,113,34.0
+B,Cash,110,33.1
+B,Credit card,109,32.8
+C,Cash,124,37.8
+C,Ewallet,106,32.3
+C,Credit card,98,29.9

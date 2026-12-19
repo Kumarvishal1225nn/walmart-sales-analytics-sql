@@ -1,0 +1,10 @@
+branch,month_name,invoices,revenue,mom_pct
+A,January,119,38681.0,
+A,February,94,29860.0,-22.8
+A,March,127,37659.0,26.1
+B,January,111,37176.0,
+B,February,109,34424.0,-7.4
+B,March,112,34597.0,0.5
+C,January,122,40435.0,
+C,February,100,32935.0,-18.5
+C,March,106,37199.0,12.9

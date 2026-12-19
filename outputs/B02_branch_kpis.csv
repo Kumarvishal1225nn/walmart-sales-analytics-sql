@@ -1,0 +1,4 @@
+branch,city,invoices,units,revenue,revenue_share_pct,avg_basket,avg_rating,revenue_rank
+C,Naypyitaw,328,1831,110569.0,34.2,337.1,7.07,1
+A,Yangon,340,1859,106200.0,32.9,312.35,7.03,2
+B,Mandalay,332,1820,106198.0,32.9,319.87,6.82,3

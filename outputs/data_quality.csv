@@ -1,0 +1,22 @@
+check,result
+A1 weekly rows,421570
+A2 stores / departments / weeks,"45 stores, 81 depts, 143 weeks"
+A3 date range,2010-02-05 to 2012-10-26
+A4 duplicate store-dept-week keys,0
+A5 negative weekly sales rows (returns exceed sales),"1285 rows, total $-88162.0"
+A6 zero-sales rows,73
+A7 orphan store ids in weekly_sales,0
+A8 store-dept series with fewer than 143 of 143 weeks (sparse departments),671
+A9 holiday flag mismatch between weekly_sales and holidays table,0
+A10 markdown missing % (all weeks),50.8
+A11 first week with markdown data,2011-11-11
+A12 store_features weeks beyond the sales data (no sales to match),1755
+B1 transaction rows,1000
+B2 duplicate invoice ids,0
+B3 null cells (any column),0
+B4 total <> (unit_price*quantity)*1.05  (rows off by > 1 cent),0
+B5 cogs <> unit_price*quantity,0
+B6 gross_income equals tax_5pct (rows),1000
+B7 distinct gross_margin_pct values,1 (value 4.7619)
+B8 date range,2019-01-01 to 2019-03-30
+B9 branches / cities,"A=Yangon,C=Naypyitaw,B=Mandalay"

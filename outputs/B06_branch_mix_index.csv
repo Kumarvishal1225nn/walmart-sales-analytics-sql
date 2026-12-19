@@ -1,0 +1,19 @@
+branch,product_line,revenue,share_in_branch_pct,mix_index
+A,Home and lifestyle,22417.0,21.1,127.0
+A,Sports and travel,19373.0,18.2,107.0
+A,Electronic accessories,18317.0,17.2,103.0
+A,Food and beverages,17163.0,16.2,93.0
+A,Fashion accessories,16333.0,15.4,91.0
+A,Health and beauty,12598.0,11.9,78.0
+B,Health and beauty,19981.0,18.8,124.0
+B,Sports and travel,19988.0,18.8,110.0
+B,Home and lifestyle,17549.0,16.5,99.0
+B,Electronic accessories,17051.0,16.1,95.0
+B,Fashion accessories,16413.0,15.5,92.0
+B,Food and beverages,15215.0,14.3,82.0
+C,Food and beverages,23767.0,21.5,124.0
+C,Fashion accessories,21560.0,19.5,116.0
+C,Electronic accessories,18969.0,17.2,102.0
+C,Health and beauty,16615.0,15.0,99.0
+C,Sports and travel,15762.0,14.3,84.0
+C,Home and lifestyle,13896.0,12.6,75.0

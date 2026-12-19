@@ -1,0 +1,5 @@
+customer_type,gender,invoices,revenue,avg_basket,avg_rating
+Member,Female,261,88147.0,337.73,6.94
+Normal,Female,240,79736.0,332.23,6.99
+Normal,Male,259,79007.0,305.05,7.02
+Member,Male,240,76077.0,316.99,6.94

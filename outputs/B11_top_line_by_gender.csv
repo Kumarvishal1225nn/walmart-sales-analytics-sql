@@ -1,0 +1,5 @@
+gender,product_line,revenue,rank_within_gender
+Female,Food and beverages,33171.0,1
+Female,Fashion accessories,30437.0,2
+Male,Health and beauty,30633.0,1
+Male,Electronic accessories,27236.0,2
