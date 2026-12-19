@@ -1,4 +1,4 @@
-"""Shared ReportLab styles/helpers for the trend report and the interview guide."""
+"""Shared ReportLab styles/helpers for the trend report."""
 from pathlib import Path
 
 import reportlab
