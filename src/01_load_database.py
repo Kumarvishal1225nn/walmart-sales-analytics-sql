@@ -8,9 +8,10 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW, OUT = ROOT / "data" / "raw", ROOT / "outputs"
+RAW, OUT = ROOT / "raw", ROOT / "outputs"
 OUT.mkdir(exist_ok=True)
 DB = ROOT / "data" / "walmart.db"
+DB.parent.mkdir(exist_ok=True)
 if DB.exists():
     DB.unlink()
 con = sqlite3.connect(DB)
